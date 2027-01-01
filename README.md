@@ -7,7 +7,7 @@ which calls the app may make, and runs your own code. You do not need it for an 
 You need Python 3.10 or newer. The package is not on PyPI yet, so say where it is:
 
 ```bash
-uv add git+https://github.com/TradersPost/traderspost-python-relay
+uv add git+https://github.com/TradersPost/traderspost-python-relay@v0.1.0
 ```
 
 [`example/server.py`](example/server.py) is a whole server.
